@@ -278,8 +278,10 @@ body {
     background-color: #c4a57b;
     border: none;
     color: #ffffff;
-    font-size: 9px;
-    font-weight: bold;
+    font-size: 15px;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
     letter-spacing: 0.5px;
     cursor: pointer;
 }
@@ -291,7 +293,10 @@ body {
     background-color: transparent;
     border: 1px solid #555555;
     color: #ffffff;
-    font-size: 9px;
+    font-size: 15px;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
     letter-spacing: 0.5px;
     cursor: pointer;
 }
@@ -332,14 +337,37 @@ body {
     justify-content: center;
 }
 
+.card-content-right p {
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 17px;
+}
+
+.card-content-right h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 50px;
+}
+
+.card-content-right {
+    font-family: 'Lora', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 19px;
+}
+
 .btn-add-white {
     height: 40px;
     padding: 0 24px;
     background-color: #ffffff;
     border: none;
     color: #000000;
-    font-size: 10px;
-    font-weight: bold;
+    font-size: 18px;
+    font-family: 'Work sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
     letter-spacing: 1.5px;
     cursor: pointer;
     transition: background-color 0.2s, color 0.2s;
@@ -392,6 +420,22 @@ body {
     font-size: 13px;
 }
 
+.signatures-subtitle {
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 17px;
+    color: #FFFFFF;
+}
+
+.signatures-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 31px;
+    color: #FFFFFF;
+}
+
 .card-grid-three {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -425,12 +469,20 @@ body {
 }
 
 .card-grid-three .dish-title {
-    font-size: 18px;
+    font-size: 31px;
     margin: 0 0 10px 0;
+    font-family: 'Bebas Neue', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
 }
 
 .card-grid-three .description {
-    font-size: 12px;
+    font-size: 19px;
+    font-family: 'Lora', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 17px;
+    color: #FFFFFF;
     color: #aaaaaa;
     line-height: 1.5;
     margin: 0 0 15px 0;
@@ -439,6 +491,11 @@ body {
 
 .card-grid-three .price {
     margin: 0 0 15px 0;
+    font-size: 15px;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 17px;
 }
 
 .card-grid-three .card-actions {
@@ -531,27 +588,34 @@ input[type=number]::-webkit-outer-spin-button {
 }
 
 .checkout-subtitle {
-    font-size: 11px;
+    font-size: 17px;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    color: #FFFFFF;
     letter-spacing: 2.5px;
-    color: #aaaaaa;
     margin: 0 0 12px 0;
     text-transform: uppercase;
     font-family: Arial, sans-serif;
 }
 
 .checkout-title {
-    font-size: 32px;
-    font-family: 'Impact', 'Bebas Neue', sans-serif;
+    font-size: 50px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    color: #FFFFFF;
     letter-spacing: 1.5px;
     margin: 0 0 20px 0;
     text-transform: uppercase;
-    color: #ffffff;
 }
 
 .checkout-description {
-    font-size: 15px;
-    font-family: 'Lora', Georgia, serif;
-    color: #cccccc;
+    font-size: 30px;
+    font-family: 'Lora', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    color: #FFFFFF;
     margin: 0 0 35px 0;
 }
 
@@ -560,8 +624,10 @@ input[type=number]::-webkit-outer-spin-button {
     border: none;
     color: #ffffff;
     padding: 16px 36px;
-    font-size: 11px;
-    font-weight: bold;
+    font-size: 19px;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
     letter-spacing: 1.5px;
     cursor: pointer;
     text-transform: uppercase;
@@ -586,6 +652,9 @@ input[type=number]::-webkit-outer-spin-button {
 
 .last {
     text-align: center;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
     font-size: 19px;
     display: flex;
     flex-direction: column;
@@ -641,7 +710,7 @@ input[type=number]::-webkit-outer-spin-button {
 
     .menuitems a {
         font-size: 26px;
-        font-family: Georgia, serif;
+        font-family: 'Work Sans', serif;
         color: #ffffff;
     }
 

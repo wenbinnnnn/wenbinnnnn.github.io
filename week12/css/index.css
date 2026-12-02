@@ -223,6 +223,9 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
 }
 
 .logo4 {
@@ -281,7 +284,7 @@ body {
 
     .menuitems a {
         font-size: 26px;
-        font-family: Georgia, serif;
+        font-family: 'Work Sans', serif;
         color: #ffffff;
     }
 

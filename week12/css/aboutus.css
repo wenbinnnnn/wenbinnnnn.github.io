@@ -65,7 +65,7 @@ body {
 }
 
 .bannerleft {
-    flex: 60%;
+    flex: 55%;
     overflow: hidden;
 }
 
@@ -79,7 +79,7 @@ body {
 }
 
 .bannerright {
-    flex: 40%;
+    flex: 45%;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -106,7 +106,7 @@ body {
 }
 
 .banner-welcome h1 {
-    font-family: 'Oswald', sans-serif;
+    font-family: 'Bebas Neue', sans-serif;
     font-size: 70px;
     font-weight: 600;
     line-height: 1.1;
@@ -124,9 +124,557 @@ body {
     margin-top: 40px;
 }
 
+.philosophy {
+    background-color: #ffffff;
+    padding: 80px 0 90px 0;
+}
+
 .philosophy2 {
     text-align: center;
-    color: rgb(0, 0, 0);
-    font-family: 'Bebas Neue', serif;
-    font-size: 40px;
+    color: #000000;
+    margin-bottom: 45px;
+}
+
+.philosophy2 h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 1;
+    letter-spacing: 1.5px;
+}
+
+.philosophy-images {
+    display: flex;
+    width: 100%;
+    gap: 4px;
+}
+
+.phil-img {
+    flex: 1;
+    height: 550px;
+    overflow: hidden;
+}
+
+.phil-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.philosophy-desc {
+    max-width: 1032px;
+    margin: 50px auto 0 auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.philosophy-desc p {
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #222222;
+}
+
+.commitment {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    height: 800px;
+    background-color: #000000;
+}
+
+.commit-text {
+    flex: 35%;
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 55px;
+    text-align: left;
+}
+
+.commit-text h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 1.05;
+    letter-spacing: 1px;
+    margin: 0 0 28px 0;
+}
+
+.commit-text p {
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #e5e5e5;
+    max-width: 340px;
+    margin: 0;
+}
+
+.commit-img1 {
+    flex: 38%;
+    overflow: hidden;
+}
+
+.commit-img2 {
+    flex: 27%;
+    overflow: hidden;
+}
+
+.commit-img1 img,
+.commit-img2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.achievements {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)), url('../images/kitchen-bg.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    padding: 140px 60px 150px 60px;
+    text-align: center;
+}
+
+.achievements-header {
+    max-width: 780px;
+    margin: 0 auto 75px auto;
+}
+
+.achievements-header h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-size: 62px;
+    line-height: 1;
+    letter-spacing: 1.5px;
+    margin: 0 0 25px 0;
+}
+
+.achievements-header p {
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.75;
+    color: #e5e5e5;
+    margin: 0;
+}
+
+.achievements-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1150px;
+    margin: 0 auto;
+    gap: 50px;
+}
+
+.achievement-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ach-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-size: 46px;
+    line-height: 1;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.ach-line {
+    width: 45px;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.45);
+    margin-bottom: 35px;
+}
+
+.ach-logo {
+    width: 100%;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ach-logo img {
+    max-width: 240px;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.header4 {
+    min-height: 480px;
+    background-image: url(../images/Rectangle\ 9.png), url(../images/last.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.last {
+    text-align: center;
+    font-size: 19px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+}
+
+.logo4 {
+    align-items: center;
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.lastdec {
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 1024px) {
+
+    .header {
+        position: relative;
+        background-color: #000000;
+        padding: 20px 35px;
+    }
+
+    .hamburger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        font-size: 36px;
+        font-weight: 300;
+        line-height: 1;
+        width: 40px;
+        height: 40px;
+        cursor: pointer;
+        position: relative;
+        z-index: 1205;
+    }
+
+    .hamburger img {
+        width: 24px;
+        height: auto;
+        display: block;
+    }
+
+    .menuitems img {
+        display: none;
+    }
+
+    .menuitems {
+        display: flex;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: #1f1f1f;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        opacity: 0;
+        transition: right 0.35s ease, opacity 0.35s ease;
+        z-index: 1200;
+    }
+
+    .menuitems.active {
+        right: 0;
+        opacity: 1;
+    }
+
+    .menuitems a {
+        font-size: 26px;
+        font-family: 'Work Sans', sans-serif;
+        color: #ffffff;
+    }
+
+    .banner {
+        flex-direction: column;
+        background-color: #000000;
+    }
+
+    .bannerleft {
+        flex: none;
+        width: 100%;
+        height: 460px;
+        overflow: hidden;
+    }
+
+    .bannerleft img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        transform: none;
+        display: block;
+    }
+
+    .bannerright {
+        flex: none;
+        width: 100%;
+        padding: 65px 40px 80px 40px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .banner-content {
+        margin-bottom: 14px;
+        gap: 0;
+        font-family: 'Work Sans', sans-serif;
+        font-size: 13px;
+        letter-spacing: 2px;
+        color: #cccccc;
+    }
+
+    .banner-content .line {
+        display: none;
+    }
+
+    .banner-welcome h1 {
+        font-family: 'Bebas Neue', 'Oswald', sans-serif;
+        font-weight: 400;
+        font-size: 62px;
+        line-height: 1;
+        letter-spacing: 1.5px;
+        margin: 0 0 28px 0;
+    }
+
+    .banner-desc {
+        max-width: 580px;
+        margin-top: 0;
+        font-family: 'Lora', serif;
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 1.75;
+        color: #e5e5e5;
+    }
+
+    .philosophy {
+        padding: 65px 0 75px 0;
+    }
+
+    .philosophy2 {
+        margin-bottom: 35px;
+    }
+
+    .philosophy2 h2 {
+        font-size: 56px;
+    }
+
+    .philosophy-images {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        gap: 2px;
+    }
+
+    .phil-img {
+        flex: 1;
+        height: 460px;
+        overflow: hidden;
+    }
+
+    .phil-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .philosophy-desc {
+        max-width: 680px;
+        margin: 40px auto 0 auto;
+        padding: 0 30px;
+    }
+
+    .philosophy-desc p {
+        font-size: 16px;
+        line-height: 1.75;
+    }
+
+    .commitment {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 550px;
+        overflow: hidden;
+    }
+
+    .commit-img1 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+    }
+
+    .commit-img1 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .commit-img1::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.55);
+    }
+
+    .commit-img2 {
+        display: none;
+    }
+
+    .commit-text {
+        position: relative;
+        z-index: 2;
+        background-color: transparent;
+        width: 100%;
+        max-width: 680px;
+        padding: 40px 30px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .commit-text h2 {
+        font-size: 56px;
+        margin-bottom: 22px;
+    }
+
+    .commit-text p {
+        max-width: 620px;
+        font-size: 16px;
+        line-height: 1.75;
+        color: #f0f0f0;
+    }
+
+    .achievements {
+        min-height: auto;
+        padding: 80px 30px;
+    }
+
+    .achievements-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 60px;
+    }
+
+    .achievement-item {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .ach-logo {
+        height: auto;
+    }
+}
+
+@media (max-width: 640px) {
+    .header {
+        padding: 18px 25px;
+    }
+
+    .bannerleft {
+        height: 320px;
+    }
+
+    .bannerright {
+        padding: 45px 25px 60px 25px;
+    }
+
+    .banner-welcome h1,
+    .commit-text h2,
+    .achievements-header h2 {
+        font-size: 46px;
+    }
+
+    .philosophy {
+        padding: 50px 0 60px 0;
+    }
+
+    .philosophy2 {
+        margin-bottom: 25px;
+        padding: 0 20px;
+    }
+
+    .philosophy2 h2 {
+        font-size: 52px;
+        line-height: 1.15;
+        max-width: 260px;
+        margin: 0 auto;
+    }
+
+    .philosophy-images {
+        display: block;
+    }
+
+    .phil-img {
+        width: 100%;
+        height: 290px;
+    }
+
+    .phil-img:nth-child(2) {
+        display: none;
+    }
+
+    .philosophy-desc {
+        margin-top: 30px;
+        padding: 0 28px;
+    }
+
+    .philosophy-desc p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .commitment {
+        height: 460px;
+    }
+
+    .commit-text p {
+        font-size: 14px;
+    }
+
+    .lastdec br {
+        display: none;
+    }
+
+    .lastdec {
+        padding: 0 25px;
+        font-size: 15px;
+    }
 }
