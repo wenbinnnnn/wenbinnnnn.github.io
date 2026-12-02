@@ -1,18 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     box-sizing: border-box;
 }
 
-
 body {
     margin: 0;
+    overflow-x: hidden;
 }
 
 .header {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
     width: 100%;
     z-index: 1100;
     position: static;
+    background-color: #000000;
+}
+
+.menuitems {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    justify-content: center;
+}
+
+.menuitems a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    color: #ffffff;
+    font-size: 32px;
+    line-height: 1;
+    z-index: 1201;
 }
 
 .banner {
@@ -35,24 +61,28 @@ body {
 
 .banner-content {
     padding-top: 100px;
-    font-style: "Regular";
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
     font-size: 15px;
 }
 
 .banner-welcome {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 35px;
+    font-weight: 400;
+    font-size: 50px;
 }
 
 .banner-desc {
     padding-top: 20px;
-    font-style: 'Regular';
+    font-family: 'Lora', sans-serif;
+    font-weight: 400;
     font-size: 19px;
 }
 
 .banner-desc2 {
     padding-top: 10px;
-    font-style: 'Regular';
+    font-family: 'Lora', sans-serif;
+    font-weight: 400;
     font-size: 19px;
 }
 
@@ -76,16 +106,21 @@ body {
 .ss {
     padding-top: 80px;
     font-size: 35px;
+    font-family: 'Lora';
+    font-weight: 400;
     font-style: italic;
 }
 
 .taste {
     font-size: 40px;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
 }
 
 .seasonaldesc {
     font-size: 25px;
+    font-family: 'Lora', sans-serif;
+    font-weight: 400;
 }
 
 .three {
@@ -99,7 +134,6 @@ body {
     text-align: center;
     align-items: center;
     font-size: 17px;
-
 }
 
 .food .beef {
@@ -122,13 +156,23 @@ body {
 
 .h {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 20px;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.three p {
+    font-family: 'Lora', sans-serif;
+    font-weight: 400;
+    font-size: 19px;
 }
 
 .more2 {
     background-color: white;
     border: 1px solid #A1A1A1;
     padding: 8px 25px;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
+    font-size: 19px;
 }
 
 .dining {
@@ -142,6 +186,8 @@ body {
 .atmoscollect {
     font-size: 15px;
     padding-top: 90px;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
 }
 
 .atmosphere {
@@ -153,10 +199,14 @@ body {
 .atmos {
     font-size: 60px;
     margin: 0;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
 }
 
 .atmosdesc {
     font-size: 19px;
+    font-family: 'Lora', sans-serif;
+    font-weight: 400;
 }
 
 .three2 {
@@ -164,13 +214,13 @@ body {
     margin: 50px 60px;
     background-color: #fff;
     padding: 40px;
-    font-family: Arial, sans-serif;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-size: 30px;
     position: relative;
 }
 
 .text {
-    font-weight: bold;
-    font-size: 20px;
     position: relative;
 }
 
@@ -219,6 +269,8 @@ body {
     font-size: 15px;
     letter-spacing: 2px;
     color: black;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
 }
 
 .reserve-btn {
@@ -250,15 +302,16 @@ body {
 }
 
 .member {
-    font-size: 50px;
-    margin: 0 0 15px 0;
+    font-size: 70px;
     font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
 }
 
 .tierdesc {
     font-size: 20px;
     line-height: 1.5;
-    font-family: 'Regular';
+    font-family: 'Lora', sans-serif;
+    font-weight: 400;
 }
 
 .membership-container {
@@ -300,6 +353,8 @@ body {
 
 .card-tier {
     font-size: 11px;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
     letter-spacing: 2px;
     text-align: center;
     margin-bottom: 15px;
@@ -307,8 +362,9 @@ body {
 }
 
 .card-price {
-    font-size: 18px;
-    font-weight: bold;
+    font-size: 30px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
     text-align: center;
     margin-bottom: 30px;
     letter-spacing: 1px;
@@ -318,10 +374,12 @@ body {
     list-style: none;
     padding: 0;
     margin: 0;
+    font-family: 'Lora', sans-serif;
+    font-weight: 400;
+    font-size: 17px;
 }
 
 .benefit-list li {
-    font-size: 13px;
     margin-bottom: 15px;
     display: flex;
     align-items: center;
@@ -330,14 +388,15 @@ body {
 
 .benefit-list li span {
     margin-right: 8px;
-    font-size: 10px;
 }
 
 .apply-btn {
     border: 1px solid rgba(255, 255, 255, 0.6);
     text-align: center;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
     padding: 8px 0;
-    font-size: 11px;
+    font-size: 15px;
     letter-spacing: 2px;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -366,24 +425,62 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
 }
-
 
 .logo4 {
     align-items: center;
     gap: 15px;
     display: flex;
     justify-content: center;
+}
 
+.lastdec {
+    max-width: 100%;
+    margin-bottom: 20px;
 }
 
 @media (max-width: 1024px) {
-    .menuitems {
+    .hamburger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 1201;
+    }
+
+    .menuitems img {
         display: none;
     }
 
-    .hamburger {
-        display: block;
+    .menuitems {
+        display: flex;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: #1f1f1f;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        opacity: 0;
+        transition: right 0.35s ease, opacity 0.35s ease;
+        z-index: 1200;
+    }
+
+    .menuitems.active {
+        right: 0;
+        opacity: 1;
+    }
+
+    .menuitems a {
+        font-size: 26px;
+        font-family: 'Work Sans', serif;
+        color: #ffffff;
     }
 
     .three {
@@ -488,7 +585,7 @@ body {
         left: auto;
         top: auto;
         margin-top: 15px;
-        font-size: 16px;
+        
         text-align: center;
     }
 
@@ -524,15 +621,7 @@ body {
     }
 }
 
-@media (max-width:640px) {
-    .menuitems {
-        display: none;
-    }
-
-    .hamburger {
-        display: block;
-    }
-
+@media (max-width: 640px) {
     .three {
         width: 100%;
         flex-direction: column;

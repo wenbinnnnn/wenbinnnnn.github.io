@@ -1,50 +1,97 @@
-.header {
-    position: static;
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
 }
 
-.chef {
+body {
     margin: 0;
-    padding: 0;
-    font-family: "Work Sans", sans-serif;
-    font-size: 15px;
+    overflow-x: hidden;
+}
+
+.header {
+    position: static;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    width: 100%;
+    background-color: #000000;
+    z-index: 1100;
+}
+
+.menuitems {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    justify-content: center;
+}
+
+.menuitems a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    color: #ffffff;
+    font-size: 32px;
+    line-height: 1;
+    z-index: 1201;
 }
 
 .banner {
     background-image: url("../images/Maskgroup.png");
     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
     color: white;
     text-align: center;
-    font-family: 'Bebas Neue', sans-serif;
-    height: 335px;
+    height: 550px;
     display: flex;
     justify-content: center;
     align-items: center;
-    background-position: center;
-    font-size: 25px;
+}
+
+.chef {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    margin: 0 0 8px 0;
+    letter-spacing: 2px;
+}
+
+.chef2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-size: 90px;
+    margin: 0;
+    line-height: 1;
 }
 
 .three {
     padding: 80px 30px;
-    background-color: rgb(255, 255, 255);
+    background-color: #ffffff;
     color: white;
     display: flex;
     gap: 20px;
-    background: linear-gradient(180deg, transparent black);
+    justify-content: center;
 }
 
 .food {
     display: flex;
-    align-items: end;
-    width: 100%;
+    align-items: flex-end;
     font-family: 'Bebas Neue', sans-serif;
-    padding: 12px;
-    font-size: 13px;
+    font-weight: 400;
+    padding: 20px;
+    font-size: 25px;
 }
 
 .right {
     text-align: right;
     width: 100%;
-    align-items: end;
+    margin: 0;
 }
 
 .lobster {
@@ -73,30 +120,37 @@
 
 .course {
     display: flex;
-    gap: 40px;
-    align-items: flex-start;
+    gap: 60px;
+    align-items: stretch;
+    margin: 0;
+    padding: 0;
 }
 
 .course-left {
     flex: 1;
+    line-height: 0;
 }
 
 .course-left img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
+    object-position: top center;
+    display: block;
 }
 
 .course-right {
     flex: 1;
+    padding: 35px 50px 25px 0;
 }
 
-.main {
-    font-size: 42px;
-    font-weight: 900;
+.course-right .main {
+    font-size: 90px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
     letter-spacing: 1px;
-    margin-bottom: 30px;
+    margin: 0 0 30px 0;
+    line-height: 1;
     text-transform: uppercase;
 }
 
@@ -114,48 +168,52 @@
     justify-content: space-between;
     align-items: baseline;
     margin-bottom: 4px;
-    justify-content: space-between;
-    align-items: baseline;
 }
 
-.title {
-    font-size: 18px;
-    font-weight: 800;
+.menu-header .title {
+    font-size: 30px;
     text-transform: uppercase;
     font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    margin: 0;
 }
 
-.price {
-    font-size: 14px;
-    font-weight: bold;
-    font-family: 'Work Sans', sans-serif;
-}
-
-.description {
-    font-family: 'Lora', serif;
+.menu-header .price {
     font-size: 15px;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
+}
+
+.menu-item .description {
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    font-size: 19px;
     color: #444;
     line-height: 1.3;
+    margin: 0;
 }
 
 .dessert {
     background-image: url(../images/Maskgroup2.png);
     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
     color: white;
     text-align: center;
     font-family: 'Bebas Neue', sans-serif;
-    height: 335px;
+    font-style: 'Regular';
+    font-weight: 400;
+    height: 400px;
     display: flex;
     justify-content: center;
     align-items: center;
-    background-position: center;
-    font-size: 50px;
+    font-size: 90px;
 }
 
 .four {
     display: flex;
     padding: 40px;
-    align-items: end;
+    align-items: flex-end;
     justify-content: center;
     gap: 30px;
     margin: 0 auto;
@@ -164,23 +222,31 @@
 .dessert-card {
     display: flex;
     flex-direction: column;
+    flex: 1;
 }
 
 .card-header {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    padding: 0;
+    padding: 0 0 6px 0;
 }
 
-.title {
+.card-header .title {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 13px;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 0.5px;
     text-transform: uppercase;
+    margin: 0;
 }
 
-.price {
-    font-size: 14px;
+.card-header .price {
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 15px;
 }
 
 .card-image img {
@@ -201,6 +267,7 @@
 .banner7 {
     background-image: url(../images/bestcroctails.png);
     background-size: cover;
+    background-repeat: no-repeat;
     background-position: center;
     padding: 10%;
     color: white;
@@ -212,25 +279,33 @@
 }
 
 .best h4 {
-    font-family: 'Bebas Neue', Impact, sans-serif;
-    font-weight: 90;
+    font-family: "Bebas Neue", sans-serif;
+    font-style: "Regular";
+    font-weight: 400;
+    font-weight: 400;
     line-height: 1;
     font-size: 90px;
     letter-spacing: 1px;
-    margin-bottom: 40px;
+    margin: 0 0 30px 0;
 }
 
 .town {
-    font-size: 25px;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 20px;
     letter-spacing: 3px;
     color: #cccccc;
     text-transform: uppercase;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
 }
 
 .crocdesc {
     position: relative;
+    font-family: 'Lora', serif;
     font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 30px;
 }
 
 .btn-about {
@@ -239,23 +314,32 @@
     border: 1px solid rgba(255, 255, 255, 0.6);
     color: #ffffff;
     text-decoration: none;
-    font-family: Arial, sans-serif;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
     font-size: 15px;
     letter-spacing: 1.5px;
     text-transform: uppercase;
     transition: all 0.3s ease;
 }
 
+.btn-about:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
 .header4 {
     min-height: 480px;
     background-image: url(../images/Rectangle\ 9.png), url(../images/last.png);
     background-size: cover;
+    background-repeat: no-repeat;
     background-position: center;
     display: flex;
     justify-content: center;
     align-items: center;
     color: white;
     text-align: center;
+    padding: 40px 20px;
 }
 
 .last {
@@ -264,24 +348,61 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
 }
-
 
 .logo4 {
     align-items: center;
     gap: 15px;
     display: flex;
     justify-content: center;
+}
 
+.lastdec {
+    max-width: 600px;
+    margin: 20px auto;
 }
 
 @media (max-width: 1024px) {
-    .menuitems {
+    .hamburger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 1201;
+    }
+
+    .menuitems img {
         display: none;
     }
 
-    .hamburger {
-        display: block;
+    .menuitems {
+        display: flex;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: #1f1f1f;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        opacity: 0;
+        transition: right 0.35s ease, opacity 0.35s ease;
+        z-index: 1200;
+    }
+
+    .menuitems.active {
+        right: 0;
+        opacity: 1;
+    }
+
+    .menuitems a {
+        font-size: 26px;
+        font-family: 'Work Sans', serif;
+        color: #ffffff;
     }
 
     .three {
@@ -295,7 +416,11 @@
 
     .course {
         flex-direction: column;
-        padding: 15px;
+        gap: 0;
+    }
+
+    .course-right {
+        padding: 40px 25px;
     }
 
     .four {
@@ -305,8 +430,7 @@
     }
 
     .dessert-card {
-        display: flex;
-        flex-direction: column;
+        width: 100%;
     }
 
     .dessert-card .card-header {
@@ -318,49 +442,30 @@
         order: 2;
     }
 
-    .dessert-card:nth-child(odd),
-    .dessert-card:nth-child(even) {
-        transform: none;
-    }
-
-    card-image img,
+    .card-image img,
     .dessert-card:nth-child(odd) .card-image img,
     .dessert-card:nth-child(even) .card-image img {
         width: 100%;
-        height: 100%;
-        aspect-ratio: auto;
+        height: auto;
         object-fit: cover;
+    }
+
+    .croctails {
+        width: 100%;
     }
 }
 
 @media (max-width: 640px) {
-    .menuitems {
-        display: none;
-    }
 
-    .hamburger {
-        display: block;
-    }
-
-    .three {
-        width: 100%;
-        flex-direction: column;
-    }
-
-    .three .food {
-        width: 100%;
+    .chef2,
+    .course-right .main,
+    .best h4 {
+        font-size: 56px;
     }
 
     .four {
-        grid-template-columns: 1fr;
+        padding: 25px 20px;
         gap: 30px;
-        max-width: 100%;
-    }
-
-    .dessert-card {
-        display: flex;
-        flex-direction: column;
-        position: static;
     }
 
     .dessert-card .card-image {
@@ -375,7 +480,7 @@
     }
 
     .dessert-card .card-header {
-        order: 2 !important;
+        order: 2;
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -387,16 +492,14 @@
     .dessert-card .title {
         color: #000000;
         font-family: 'Bebas Neue', sans-serif;
-        font-size: 15px;
+        font-size: 18px;
         letter-spacing: 0.5px;
-        text-shadow: none;
     }
 
     .dessert-card .price {
         color: #000000;
-        font-size: 13px;
+        font-size: 14px;
         font-weight: normal;
-        text-shadow: none;
     }
 
     .dessert-card .price::before {

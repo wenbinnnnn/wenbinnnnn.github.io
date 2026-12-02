@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Menu</title>
     <link rel="stylesheet" href="css/headerfooter.css">
     <link rel="stylesheet" href="css/menu.css">
 </head>
@@ -15,25 +15,28 @@
             <img src="images/Group 185.png" alt="Positivius Logo" width="120">
         </div>
 
-        <div class="menuitems">
-            <div>Home</div>
-            <div>Menu</div>
-            <div>Order</div>
-            <div>Promotion</div>
-            <div>About US</div>
-            <div>Our Restaurant</div>
-            <img src="images/order 1.png">
+        <div class="menuitems" id="mobile-menu">
+            <div><a href="index.html">Home</a></div>
+            <div><a href="menu.html">Menu</a></div>
+            <div><a href="order.html">Order</a></div>
+            <div><a href="promotion.html">Promotion</a></div>
+            <div><a href="aboutus.html">About US</a></div>
+            <div><a href="restaurant.html">Our Restaurant</a></div>
+            <img src="images/order 1.png" alt="Order">
         </div>
-        <div class="hamburger">
+
+        <div class="hamburger" id="menu-toggle">
             <img src="images/hamburger.png" alt="Hamburger Menu" width="20">
         </div>
     </div>
+
     <div class="banner">
         <div class="recommendation">
             <p class="chef">CHEF'S</p>
-            <h1>RECOMMENDATION</h1>
+            <h1 class="chef2">RECOMMENDATION</h1>
         </div>
     </div>
+
     <div class="three">
         <div class="food lobster">
             <h2 class="right">BUTTER-POACHED LOBSTER</h2>
@@ -45,6 +48,7 @@
             <h2 class="right">DUCK BREAST WITH CHERRY SAUCE</h2>
         </div>
     </div>
+
     <div class="course">
         <div class="course-left">
             <img src="images/Group 777.png" alt="Course Image">
@@ -116,13 +120,12 @@
             </div>
         </div>
     </div>
-    </div>
-    </div>
+
     <div class="dessert">
         <h4>DESSERT</h4>
     </div>
-    <div class="four">
 
+    <div class="four">
         <div class="dessert-card">
             <div class="card-image">
                 <img src="images/LimePieWithDarkCrust.png" alt="Lime Pie With Dark Crust">
@@ -162,35 +165,34 @@
                 <img src="images/creme brulee.png" alt="Crème Brûlée">
             </div>
         </div>
-
     </div>
+
     <div class="banner7">
-        <div class=croctails>
+        <div class="croctails">
             <div class="best">
                 <h4>BEST CROCTAILS</h4>
-                <p CLASS="town">IN TOWN</p>
+                <p class="town">IN TOWN</p>
             </div>
             <div class="divider"></div>
             <div class="crocdesc">
                 <p>Enjoy a selection of handcrafted cocktails
                     made with premium spirits and fresh ingredients.<br>
                     Whether you prefer classic favorites or unique signature<br>
-                     drinks, there's a perfect cocktail for
+                    drinks, there's a perfect cocktail for
                     every taste.</p>
             </div>
             <a href="#" class="btn-about">ABOUT OUR CROCTAILS</a>
         </div>
     </div>
-     <div class="header4">
 
+    <div class="header4">
         <div class="last">
-
             <div class="header-logo">
                 <img src="images/Group 185.png" alt="Romaliya Logo">
             </div>
 
-            <p>
-                From the first welcome to the last bite, every detail is designed to create a<br>
+            <p class="lastdec">
+                From the first welcome to the last bite, every detail is designed to create a
                 memorable dining experience for you and your loved ones.
             </p>
 
@@ -200,8 +202,10 @@
                 <div><img src="images/instagram.png" alt="Instagram"></div>
                 <div><img src="images/youtube.png" alt="Youtube"></div>
             </div>
-
         </div>
+    </div>
+
+    <script src="js/mobile-menu.js"></script>
 </body>
 
 </html>
