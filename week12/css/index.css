@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.header {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    width: 100%;
+    z-index: 1100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.banner {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.bannerleft {
+    flex: 1;
+    background-color: black;
+    padding: 60px 50px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.banner-content {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.banner-desc {
+    padding-top: 20px;
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.banner-welcome {
+    font-family: 'Bebas Neue';
+    font-size: 50px;
+    font-weight: 400;
+    margin: 10px 0;
+    line-height: 1;
+}
+
+.bannerright {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.bannerright img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.menuitems {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.menuitems a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    color: #ffffff;
+    font-size: 32px;
+    line-height: 1;
+    z-index: 1201;
+}
+
+.header2 {
+    text-align: center;
+}
+
+.sfh {
+    padding-top: 80px;
+    font-size: 35px;
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.popular {
+    font-size: 60px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+}
+
+.menudesc {
+    font-size: 25px;
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    font-style: Regular;
+}
+
+.three {
+    padding: 80px 0;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    align-items: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+}
+
+.three .food {
+    flex: 1;
+    font-size: 25px;
+}
+
+.three .img {
+    background-image: url(../images/Dessert.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+}
+
+.three .special {
+    flex: 2;
+    font-size: 40px;
+}
+
+.three .special .img {
+    background-image: url(../images/Chef\ Specials.jpg);
+    height: 550px;
+}
+
+.three .seasonal .img {
+    background-image: url(../images/Seasonal.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+}
+
+.more {
+    background-color: white;
+    border-width: 0.1;
+    padding: 8px 25px;
+}
+
+.header3 {
+    display: flex;
+    background-image: url('../images/Dining\ Table.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.atmosphere {
+    min-height: 800px;
+    padding: 100px 0 0 17%;
+    color: white;
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.atmos h4 {
+    font-size: 70px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    margin: 0 0 20px 0;
+    line-height: 1;
+}
+
+.atmosdesc {
+    font-size: 25px;
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.header4 {
+    min-height: 480px;
+    background-image: url(../images/Rectangle\ 9.png), url(../images/last.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.last {
+    text-align: center;
+    font-size: 19px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo4 {
+    align-items: center;
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.lastdec {
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 1024px) {
+
+    .header {
+        position: relative;
+        background-color: #000000;
+        padding: 20px 30px;
+    }
+
+    .hamburger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 1201;
+    }
+
+    .menuitems img {
+        display: none;
+    }
+
+    .menuitems {
+        display: flex;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: #1f1f1f;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        opacity: 0;
+        transition: right 0.35s ease, opacity 0.35s ease;
+        z-index: 1200;
+    }
+
+    .menuitems.active {
+        right: 0;
+        opacity: 1;
+    }
+
+    .menuitems a {
+        font-size: 26px;
+        font-family: Georgia, serif;
+        color: #ffffff;
+    }
+
+    .banner {
+        flex-direction: column-reverse;
+        min-height: auto;
+    }
+
+    .bannerright {
+        width: 100%;
+        height: auto;
+        flex: none;
+    }
+
+    .bannerright img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        object-position: left center;
+        display: block;
+    }
+
+    .bannerleft {
+        width: 100%;
+        flex: none;
+        padding: 70px 30px 90px;
+        align-items: center;
+    }
+
+    .banner-content,
+    .banner-welcome,
+    .banner-desc {
+        width: 100%;
+        max-width: 420px;
+        text-align: left;
+    }
+
+    .banner-content {
+        font-size: 13px;
+        letter-spacing: 1.5px;
+    }
+
+    .banner-welcome h1 {
+        font-size: 64px;
+        margin: 15px 0 25px 0;
+    }
+
+    .banner-desc {
+        padding-top: 0;
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .three {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .three .food {
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .three {
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+        display: flex;
+    }
+}
