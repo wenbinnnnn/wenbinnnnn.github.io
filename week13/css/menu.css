@@ -1,0 +1,508 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.header {
+    position: static;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    width: 100%;
+    background-color: #000000;
+    z-index: 1100;
+}
+
+.menuitems {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    justify-content: center;
+}
+
+.menuitems a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    color: #ffffff;
+    font-size: 32px;
+    line-height: 1;
+    z-index: 1201;
+}
+
+.banner {
+    background-image: url("../images/Maskgroup.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+    text-align: center;
+    height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chef {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    margin: 0 0 8px 0;
+    letter-spacing: 2px;
+}
+
+.chef2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-size: 90px;
+    margin: 0;
+    line-height: 1;
+}
+
+.three {
+    padding: 80px 30px;
+    background-color: #ffffff;
+    color: white;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.food {
+    display: flex;
+    align-items: flex-end;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    padding: 20px;
+    font-size: 25px;
+}
+
+.right {
+    text-align: right;
+    width: 100%;
+    margin: 0;
+}
+
+.lobster {
+    background-image: url(../images/lobster.png);
+    background-size: cover;
+    background-position: center;
+    height: 513px;
+    width: 469px;
+}
+
+.cake {
+    background-image: url(../images/cake.png);
+    background-size: cover;
+    background-position: center;
+    height: 513px;
+    width: 469px;
+}
+
+.duck {
+    background-image: url(../images/duck.png);
+    background-size: cover;
+    background-position: center;
+    height: 513px;
+    width: 469px;
+}
+
+.course {
+    display: flex;
+    gap: 60px;
+    align-items: stretch;
+    margin: 0;
+    padding: 0;
+}
+
+.course-left {
+    flex: 1;
+    line-height: 0;
+}
+
+.course-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+
+.course-right {
+    flex: 1;
+    padding: 35px 50px 25px 0;
+}
+
+.course-right .main {
+    font-size: 90px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin: 0 0 30px 0;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.menu-item {
+    padding: 14px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 4px;
+}
+
+.menu-header .title {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    margin: 0;
+}
+
+.menu-header .price {
+    font-size: 15px;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
+}
+
+.menu-item .description {
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    font-size: 19px;
+    color: #444;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.dessert {
+    background-image: url(../images/Maskgroup2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+    text-align: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 90px;
+}
+
+.four {
+    display: flex;
+    padding: 40px;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 30px;
+    margin: 0 auto;
+}
+
+.dessert-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 0 0 6px 0;
+}
+
+.card-header .title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.card-header .price {
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.card-image img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+}
+
+.dessert-card:nth-child(odd) .card-image img {
+    height: 390px;
+}
+
+.dessert-card:nth-child(even) .card-image img {
+    height: 350px;
+}
+
+.banner7 {
+    background-image: url(../images/bestcroctails.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 10%;
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.croctails {
+    width: 50%;
+}
+
+.best h4 {
+    font-family: "Bebas Neue", sans-serif;
+    font-style: "Regular";
+    font-weight: 400;
+    font-weight: 400;
+    line-height: 1;
+    font-size: 90px;
+    letter-spacing: 1px;
+    margin: 0 0 30px 0;
+}
+
+.town {
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 3px;
+    color: #cccccc;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.crocdesc {
+    position: relative;
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.btn-about {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Work Sans', sans-serif;
+    font-style: 'Regular';
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.btn-about:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.header4 {
+    min-height: 480px;
+    background-image: url(../images/Rectangle\ 9.png), url(../images/last.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.last {
+    text-align: center;
+    font-size: 19px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
+}
+
+.logo4 {
+    align-items: center;
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.lastdec {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+@media (max-width: 1024px) {
+    .hamburger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 1201;
+    }
+
+    .menuitems img {
+        display: none;
+    }
+
+    .menuitems {
+        display: flex;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: #1f1f1f;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        opacity: 0;
+        transition: right 0.35s ease, opacity 0.35s ease;
+        z-index: 1200;
+    }
+
+    .menuitems.active {
+        right: 0;
+        opacity: 1;
+    }
+
+    .menuitems a {
+        font-size: 26px;
+        font-family: 'Work Sans', serif;
+        color: #ffffff;
+    }
+
+    .three {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .three .food {
+        width: 100%;
+    }
+
+    .course {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .course-right {
+        padding: 40px 25px;
+    }
+
+    .four {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .dessert-card {
+        width: 100%;
+    }
+
+    .dessert-card .card-header {
+        order: 1;
+        padding-bottom: 6px;
+    }
+
+    .dessert-card .card-image {
+        order: 2;
+    }
+
+    .card-image img,
+    .dessert-card:nth-child(odd) .card-image img,
+    .dessert-card:nth-child(even) .card-image img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .croctails {
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+
+    .chef2,
+    .course-right .main,
+    .best h4 {
+        font-size: 56px;
+    }
+
+    .four {
+        padding: 25px 20px;
+        gap: 30px;
+    }
+
+    .dessert-card .card-image {
+        order: 1;
+        width: 100%;
+    }
+
+    .dessert-card .card-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .dessert-card .card-header {
+        order: 2;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 10px;
+        padding-bottom: 5px;
+        width: 100%;
+    }
+
+    .dessert-card .title {
+        color: #000000;
+        font-family: 'Bebas Neue', sans-serif;
+        font-size: 18px;
+        letter-spacing: 0.5px;
+    }
+
+    .dessert-card .price {
+        color: #000000;
+        font-size: 14px;
+        font-weight: normal;
+    }
+
+    .dessert-card .price::before {
+        content: '- ';
+    }
+}
